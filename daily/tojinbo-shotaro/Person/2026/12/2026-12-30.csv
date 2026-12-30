@@ -1,0 +1,25 @@
+placement,object class,aggregate from,aggregate to,total count
+tojinbo-shotaro,Person,2026-12-30 00:00:00,2026-12-30 01:00:00,2
+tojinbo-shotaro,Person,2026-12-30 01:00:00,2026-12-30 02:00:00,2
+tojinbo-shotaro,Person,2026-12-30 02:00:00,2026-12-30 03:00:00,3
+tojinbo-shotaro,Person,2026-12-30 03:00:00,2026-12-30 04:00:00,0
+tojinbo-shotaro,Person,2026-12-30 04:00:00,2026-12-30 05:00:00,1
+tojinbo-shotaro,Person,2026-12-30 05:00:00,2026-12-30 06:00:00,3
+tojinbo-shotaro,Person,2026-12-30 06:00:00,2026-12-30 07:00:00,120
+tojinbo-shotaro,Person,2026-12-30 07:00:00,2026-12-30 08:00:00,31
+tojinbo-shotaro,Person,2026-12-30 08:00:00,2026-12-30 09:00:00,103
+tojinbo-shotaro,Person,2026-12-30 09:00:00,2026-12-30 10:00:00,410
+tojinbo-shotaro,Person,2026-12-30 10:00:00,2026-12-30 11:00:00,1599
+tojinbo-shotaro,Person,2026-12-30 11:00:00,2026-12-30 12:00:00,2734
+tojinbo-shotaro,Person,2026-12-30 12:00:00,2026-12-30 13:00:00,2669
+tojinbo-shotaro,Person,2026-12-30 13:00:00,2026-12-30 14:00:00,2868
+tojinbo-shotaro,Person,2026-12-30 14:00:00,2026-12-30 15:00:00,3094
+tojinbo-shotaro,Person,2026-12-30 15:00:00,2026-12-30 16:00:00,2336
+tojinbo-shotaro,Person,2026-12-30 16:00:00,2026-12-30 17:00:00,1303
+tojinbo-shotaro,Person,2026-12-30 17:00:00,2026-12-30 18:00:00,126
+tojinbo-shotaro,Person,2026-12-30 18:00:00,2026-12-30 19:00:00,2
+tojinbo-shotaro,Person,2026-12-30 19:00:00,2026-12-30 20:00:00,2
+tojinbo-shotaro,Person,2026-12-30 20:00:00,2026-12-30 21:00:00,11
+tojinbo-shotaro,Person,2026-12-30 21:00:00,2026-12-30 22:00:00,0
+tojinbo-shotaro,Person,2026-12-30 22:00:00,2026-12-30 23:00:00,3
+tojinbo-shotaro,Person,2026-12-30 23:00:00,2026-12-31 00:00:00,1
