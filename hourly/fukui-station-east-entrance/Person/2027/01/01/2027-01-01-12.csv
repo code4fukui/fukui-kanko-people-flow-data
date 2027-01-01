@@ -1,0 +1,13 @@
+placement,object class,aggregate from,aggregate to,total count
+fukui-station-east-entrance,Person,2027-01-01 12:00:00,2027-01-01 12:05:00,120
+fukui-station-east-entrance,Person,2027-01-01 12:05:00,2027-01-01 12:10:00,86
+fukui-station-east-entrance,Person,2027-01-01 12:10:00,2027-01-01 12:15:00,88
+fukui-station-east-entrance,Person,2027-01-01 12:15:00,2027-01-01 12:20:00,102
+fukui-station-east-entrance,Person,2027-01-01 12:20:00,2027-01-01 12:25:00,102
+fukui-station-east-entrance,Person,2027-01-01 12:25:00,2027-01-01 12:30:00,107
+fukui-station-east-entrance,Person,2027-01-01 12:30:00,2027-01-01 12:35:00,84
+fukui-station-east-entrance,Person,2027-01-01 12:35:00,2027-01-01 12:40:00,103
+fukui-station-east-entrance,Person,2027-01-01 12:40:00,2027-01-01 12:45:00,102
+fukui-station-east-entrance,Person,2027-01-01 12:45:00,2027-01-01 12:50:00,82
+fukui-station-east-entrance,Person,2027-01-01 12:50:00,2027-01-01 12:55:00,112
+fukui-station-east-entrance,Person,2027-01-01 12:55:00,2027-01-01 13:00:00,86
